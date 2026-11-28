@@ -1,51 +1,68 @@
 # AutoCAD 3D Building Design: From a 2D Floor Plan to a Complete Modern Home
 
-> Every great building begins as a line on a screen.
+> Every great building begins as a line on a screen. In a 30-second video, that line becomes a home.
 
-This project is a **30-second explainer video** and written workflow that shows how a drawing in AutoCAD grows from a 2D floor plan into a finished 3D modern home. This repository holds the written summary of the workflow. The video itself is not stored here.
+A written walkthrough of an AutoCAD workflow that turns a precise 2D floor plan into a finished three-storey 3D building. It follows the three scenes of my 30-second explainer video, shared as a LinkedIn post. This repository holds the written summary only. The video and the drawing files are not included.
 
-## The workflow in three steps
+## The workflow at a glance
 
-### 1. The 2D floor plan (0:00 to 0:10)
+| Scene | Time | Stage | Result |
+| --- | --- | --- | --- |
+| 1 | 0:00 to 0:10 | The 2D floor plan | A clean, dimensioned plan organised in layers |
+| 2 | 0:10 to 0:20 | From 2D to 3D | Walls extruded, doors and windows placed, roof built, model checked |
+| 3 | 0:20 to 0:30 | The finished 3D building | A complete modern three-storey home in realistic shaded view |
 
-The design starts in AutoCAD with a precise 2D floor plan: living room, two bedrooms, kitchen and bathroom, with exact dimensions for every wall.
+## Scene 1: The 2D floor plan (0:00 to 0:10)
 
-Separate **layers** keep the drawing clean and organised, so every line has a clear purpose:
+The design starts inside AutoCAD with a precise 2D floor plan. The living room, two bedrooms, kitchen and bathroom are drawn room by room, with exact dimensions for every wall.
 
-- Walls
-- Doors
-- Windows
-- Dimensions
-- Annotations
+Separate layers keep the work clean and organised, so every line has a clear purpose:
 
-Commands such as `POLYLINE` and `EXTRUDE` turn the flat drawing into the foundation of the 3D model.
+| Layer | Purpose |
+| --- | --- |
+| **Walls** | Structure and room boundaries |
+| **Doors** | Door openings and swings |
+| **Windows** | Window positions and sizes |
+| **Dimensions** | Measurements for every wall |
+| **Annotations** | Room names and notes |
 
-### 2. From 2D to 3D (0:10 to 0:20)
+Commands such as **POLYLINE** and **EXTRUDE** turn the flat drawing into the foundation of the 3D model.
 
-- The walls are extruded upward into three dimensions
-- Windows and doors are inserted in their exact positions
-- The roof is built and shaped to complete the structure
-- The model is checked in **wireframe** and in **shaded realistic** view, and orbited from every angle, so proportions, openings and roof lines can be verified before moving forward
+## Scene 2: From 2D to 3D (0:10 to 0:20)
 
-### 3. The finished 3D building (0:20 to 0:30)
+1. The walls are extruded upward into three dimensions.
+2. Windows and doors are inserted in their exact positions.
+3. The roof is built and shaped to complete the structure.
+4. The model is checked in **wireframe** and in **shaded realistic** view.
+5. The model is orbited from every angle, so proportions, openings and roof lines are verified before moving forward.
 
-The result is a complete modern three-storey home with large glass windows, open balconies, clean lines and a finished facade, shown in realistic shaded view. Rotating the model reveals the design from every side: the entrance, the garage, the balconies and the way light falls across the building.
+## Scene 3: The finished 3D building (0:20 to 0:30)
+
+The result is a complete modern three-storey home with:
+
+- Large glass windows
+- Open balconies
+- Clean lines and a finished facade
+- An entrance and a garage
+
+Shown in realistic shaded view and rotated to reveal the design from every side, including the way light falls across the building.
 
 ## Key ideas
 
 | Idea | Why it matters |
 | --- | --- |
-| Layer discipline | Walls, doors, windows, dimensions and annotations stay separate, so the drawing is easy to edit and read |
-| Accurate dimensions | Every wall is dimensioned before any 3D work begins |
-| Extrude from clean geometry | Closed polylines extrude into reliable 3D solids |
-| Verify in several views | Wireframe, shaded view and orbit catch errors before the design is finalised |
+| Layers from the start | Keeps a drawing readable and easy to edit |
+| Exact dimensions | Every later 3D step depends on the plan being right |
+| Verify before moving on | Wireframe and shaded views catch proportion and roof problems early |
 
-## Tools
+## Skills shown
 
-AutoCAD (2D drafting and 3D modelling).
+AutoCAD 2D drafting, AutoCAD 3D modelling, floor plan design, layer management, building design visualisation.
 
-## About the author
+## Author
 
-I am an Urban and Regional Planner (CUET) and have taught AutoCAD, ArcGIS and CorelDRAW to students and office staff. See my portfolio: [sites.google.com/view/faridur-rahman-research](https://sites.google.com/view/faridur-rahman-research)
+Faridur Rahman, Urban and Regional Planner (CUET), with years of experience teaching AutoCAD, ArcGIS and CorelDRAW. Portfolio: [sites.google.com/view/faridur-rahman-research](https://sites.google.com/view/faridur-rahman-research)
+
+*Precision in every line, clarity in every view: that is how a drawing becomes a home.*
 
 Prepared by Faridur Rahman
